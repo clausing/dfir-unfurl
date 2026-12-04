@@ -3,6 +3,12 @@
 <!-- markdownlint-disable MD033 -->
 This file will be used to document notable changes
 
+## 2026-12-04
+
+### Changed
+
+- Update to release 2026.11.24
+
 ## 2026-10-07
 
 ### Changed
